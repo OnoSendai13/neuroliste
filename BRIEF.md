@@ -91,10 +91,11 @@ The existing frontend calls these endpoints. Replace them with equivalent Firest
 `Mixte` (the old API accepted the codes `L`, `S`, `H`, `B` and mapped them to those labels —
 support both).
 
-The **Corrections panel** (`components/CorrectionsPanel.jsx`) edits address corrections that
-currently live in a local file. In the web version, corrections must be **read-only** for the
-public app, or written through Firebase Auth (Sign in with Google) — the Starter Tier bundle
-includes Firebase Authentication. Decide, implement, and explain it in your final message.
+The **Corrections panel** (`components/CorrectionsPanel.jsx`) talks to the local CSV files
+through the **Electron IPC bridge** (`window.electronAPI.corrections`) and is already hidden
+outside Electron. **Omit it from the web version** — it has no meaning without a local file
+system. The correction CSVs stay on the local machine (they are part of the monthly
+refresh workflow, not of the published app).
 
 ## 5. Security rules
 
