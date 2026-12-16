@@ -1,0 +1,931 @@
+{
+  "collection": "neurologues",
+  "count": 3629,
+  "source": "RPPS / data.gouv.fr (annuaire des professionnels de sante)",
+  "champs": [
+    "id_ppss",
+    "numero_rpps",
+    "nom",
+    "prenom",
+    "sexe",
+    "adresse",
+    "code_postal",
+    "commune",
+    "departement",
+    "region",
+    "tel",
+    "mail",
+    "code_profession",
+    "libelle_profession",
+    "mode_exercice",
+    "code_mode_exercice",
+    "structure",
+    "type_etablissement",
+    "diplome_neuro",
+    "specialite_code",
+    "specialite_libelle",
+    "date_extraction",
+    "date_import",
+    "statut"
+  ],
+  "champs_exclus_du_seed_firestore": [
+    "date_naissance",
+    "ine"
+  ],
+  "cle_document": "id_ppss",
+  "extractions_recentes": {},
+  "agregats": {
+    "par_departement": {
+      "75": 417,
+      "69": 160,
+      "59": 138,
+      "13": 132,
+      "33": 107,
+      "31": 85,
+      "67": 77,
+      "76": 73,
+      "94": 72,
+      "06": 72,
+      "92": 71,
+      "34": 69,
+      "38": 61,
+      "35": 58,
+      "29": 53,
+      "44": 51,
+      "54": 48,
+      "64": 48,
+      "49": 47,
+      "14": 42,
+      "37": 36,
+      "25": 36,
+      "21": 36,
+      "74": 35,
+      "63": 35,
+      "78": 33,
+      "42": 33,
+      "93": 32,
+      "80": 32,
+      "974": 31,
+      "62": 30,
+      "56": 30,
+      "17": 30,
+      "30": 29,
+      "87": 27,
+      "26": 27,
+      "51": 26,
+      "68": 26,
+      "57": 25,
+      "86": 25,
+      "83": 24,
+      "73": 23,
+      "91": 22,
+      "71": 22,
+      "95": 20,
+      "81": 18,
+      "60": 17,
+      "84": 16,
+      "22": 16,
+      "85": 15,
+      "66": 14,
+      "50": 13,
+      "45": 13,
+      "77": 13,
+      "971": 12,
+      "10": 11,
+      "82": 10,
+      "972": 10,
+      "11": 10,
+      "88": 10,
+      "05": 9,
+      "79": 9,
+      "02": 8,
+      "72": 8,
+      "28": 8,
+      "32": 8,
+      "01": 7,
+      "24": 7,
+      "19": 7,
+      "89": 6,
+      "90": 6,
+      "03": 6,
+      "07": 6,
+      "46": 6,
+      "27": 5,
+      "43": 5,
+      "40": 5,
+      "53": 5,
+      "52": 4,
+      "16": 4,
+      "47": 4,
+      "2B": 4,
+      "12": 4,
+      "08": 4,
+      "973": 4,
+      "41": 3,
+      "70": 3,
+      "18": 3,
+      "61": 3,
+      "65": 3,
+      "2A": 2,
+      "39": 2,
+      "58": 2,
+      "976": 2,
+      "04": 1,
+      "36": 1,
+      "98": 1,
+      "978": 1,
+      "48": 1,
+      "15": 1
+    },
+    "par_region": {
+      "IDF": 680,
+      "AuRA": 399,
+      "NAQ": 273,
+      "Occitanie": 257,
+      "PAC": 254,
+      "Grand Est": 231,
+      "HDF": 225,
+      "BIF": 157,
+      "Normandie": 136,
+      "PDL": 126,
+      "BFC": 113,
+      "Centre-Val": 64,
+      "RE": 31,
+      "GP": 12,
+      "FP": 10,
+      "Corse": 6,
+      "GF": 4,
+      "YT": 2,
+      "PF": 1,
+      "SM": 1
+    },
+    "par_mode_exercice": {
+      "Salarié": 2161,
+      "Lib,indép,artis,com": 955,
+      "Bénévole": 7
+    },
+    "par_profession": {
+      "Médecin": 3627,
+      "Psychothérapeute": 2
+    }
+  },
+  "communes_par_departement": {
+    "01": [
+      "Bourg-en-Bresse",
+      "Viriat"
+    ],
+    "02": [
+      "Château-Thierry",
+      "Saint-Quentin",
+      "Soissons"
+    ],
+    "03": [
+      "Montluçon",
+      "Moulins",
+      "Vichy"
+    ],
+    "04": [
+      "Manosque"
+    ],
+    "05": [
+      "Briançon",
+      "Embrun",
+      "Gap"
+    ],
+    "06": [
+      "Antibes",
+      "Beausoleil",
+      "Cagnes-sur-Mer",
+      "Cannes",
+      "Grasse",
+      "Le Cannet",
+      "Menton",
+      "Mougins",
+      "Nice",
+      "Saint-Laurent-du-Var"
+    ],
+    "07": [
+      "Annonay",
+      "Aubenas",
+      "Joyeuse",
+      "Saint-Agrève"
+    ],
+    "08": [
+      "Charleville-Mézières"
+    ],
+    "10": [
+      "Bar-sur-Aube",
+      "Bouilly",
+      "Rosières-près-Troyes",
+      "Saint-André-les-Vergers",
+      "Saint-Julien-les-Villas",
+      "Troyes"
+    ],
+    "11": [
+      "Carcassonne",
+      "Limoux",
+      "Narbonne"
+    ],
+    "12": [
+      "Baraqueville",
+      "Rodez",
+      "Villefranche-de-Rouergue"
+    ],
+    "13": [
+      "Aix-en-Provence",
+      "Arles",
+      "Aubagne",
+      "Auriol",
+      "Carry-le-Rouet",
+      "MARSEILLE",
+      "Marseille",
+      "Marseille 11e  Arrondissement",
+      "Marseille 12e  Arrondissement",
+      "Marseille 15e  Arrondissement",
+      "Marseille 3e  Arrondissement",
+      "Marseille 5e  Arrondissement",
+      "Marseille 8e  Arrondissement",
+      "Marseille 9e  Arrondissement",
+      "Martigues",
+      "Plan-de-Cuques",
+      "Pélissanne",
+      "Saint-Victoret",
+      "Simiane-Collongue",
+      "Éguilles"
+    ],
+    "14": [
+      "Bayeux",
+      "Caen",
+      "Courseulles-sur-Mer",
+      "Hérouville-Saint-Clair",
+      "Les Monts d'Aunay",
+      "Lisieux",
+      "Thury-Harcourt-le-Hom"
+    ],
+    "15": [
+      "Aurillac"
+    ],
+    "16": [
+      "Roullet-Saint-Estèphe",
+      "Saint-Michel"
+    ],
+    "17": [
+      "La Rochelle",
+      "Périgny",
+      "Royan",
+      "Saint-Georges-de-Didonne",
+      "Saintes"
+    ],
+    "18": [
+      "Bourges"
+    ],
+    "19": [
+      "Brive-la-Gaillarde",
+      "Tulle"
+    ],
+    "21": [
+      "Auxonne",
+      "Beaune",
+      "Dijon",
+      "Semur-en-Auxois",
+      "Talant"
+    ],
+    "22": [
+      "Lannion",
+      "Paimpol",
+      "Saint-Brieuc"
+    ],
+    "24": [
+      "Bergerac",
+      "La Force",
+      "Périgueux"
+    ],
+    "25": [
+      "BESANCON",
+      "Besançon",
+      "Labergement-Sainte-Marie",
+      "Montbéliard",
+      "Pontarlier"
+    ],
+    "26": [
+      "Cléon-d'Andran",
+      "Die",
+      "Montélimar",
+      "Montéléger",
+      "Romans-sur-Isère",
+      "Tain-l'Hermitage",
+      "Valence"
+    ],
+    "27": [
+      "Louviers",
+      "Pont-Audemer",
+      "Pont-de-l'Arche",
+      "Évreux"
+    ],
+    "28": [
+      "Chartres",
+      "Dreux",
+      "Le Coudray",
+      "Nogent-le-Rotrou"
+    ],
+    "29": [
+      "Brest",
+      "Châteaulin",
+      "Douarnenez",
+      "Guipavas",
+      "Henvic",
+      "Landerneau",
+      "Morlaix",
+      "Pont-l'Abbé",
+      "Quimper"
+    ],
+    "2A": [
+      "Ajaccio"
+    ],
+    "2B": [
+      "Bastia",
+      "Furiani",
+      "Monticello"
+    ],
+    "30": [
+      "Alès",
+      "Nîmes",
+      "Quissac",
+      "Uzès"
+    ],
+    "31": [
+      "Auterive",
+      "Cornebarrieu",
+      "L'Union",
+      "Muret",
+      "Plaisance-du-Touch",
+      "Quint-Fonsegrives",
+      "Saint-Jean",
+      "TOULOUSE",
+      "Toulouse"
+    ],
+    "32": [
+      "Auch",
+      "L'Isle-Jourdain",
+      "Montégut"
+    ],
+    "33": [
+      "Ambarès-et-Lagrave",
+      "BIGANOS",
+      "BORDEAUX",
+      "Bordeaux",
+      "Bruges",
+      "Floirac",
+      "Gujan-Mestras",
+      "La Teste-de-Buch",
+      "Langon",
+      "Le Bouscat",
+      "Libourne",
+      "Pessac",
+      "Talence",
+      "Villenave-d'Ornon"
+    ],
+    "34": [
+      "Béziers",
+      "Castelnau-le-Lez",
+      "Lunel",
+      "Montferrier-sur-Lez",
+      "Montpellier",
+      "Saint-Jean-de-Védas",
+      "Saint-Martin-de-Londres",
+      "Sète"
+    ],
+    "35": [
+      "Cesson-Sévigné",
+      "Chantepie",
+      "Combourg",
+      "RENNES",
+      "Redon",
+      "Rennes",
+      "Saint-Grégoire",
+      "Saint-Malo",
+      "Vern-sur-Seiche"
+    ],
+    "36": [
+      "Châteauroux"
+    ],
+    "37": [
+      "Amboise",
+      "Chambray-lès-Tours",
+      "Joué-lès-Tours",
+      "Saint-Avertin",
+      "Saint-Cyr-sur-Loire",
+      "Tours"
+    ],
+    "38": [
+      "Bourgoin-Jallieu",
+      "Crolles",
+      "Grenoble",
+      "La Tronche",
+      "Meylan",
+      "Saint-Ismier",
+      "Saint-Martin-d'Hères",
+      "Vienne",
+      "Voiron",
+      "Échirolles"
+    ],
+    "39": [
+      "Lons-le-Saunier"
+    ],
+    "40": [
+      "Capbreton",
+      "Dax",
+      "Mont-de-Marsan"
+    ],
+    "41": [
+      "Blois"
+    ],
+    "42": [
+      "Feurs",
+      "L'Étrat",
+      "Roanne",
+      "Saint-Priest-en-Jarez",
+      "Saint-Étienne",
+      "VILLEREST"
+    ],
+    "43": [
+      "Le Puy-en-Velay"
+    ],
+    "44": [
+      "Châteaubriant",
+      "NANTES",
+      "Nantes",
+      "Saint-Herblain",
+      "Saint-Nazaire",
+      "Vertou"
+    ],
+    "45": [
+      "Fleury-les-Aubrais",
+      "La Chapelle-Saint-Mesmin",
+      "La Ferté-Saint-Aubin",
+      "Olivet",
+      "Orléans",
+      "Saran"
+    ],
+    "46": [
+      "Cahors",
+      "Figeac"
+    ],
+    "47": [
+      "Agen",
+      "Pont-du-Casse"
+    ],
+    "48": [
+      "Serverette"
+    ],
+    "49": [
+      "Angers",
+      "Cholet",
+      "Saumur",
+      "Trélazé"
+    ],
+    "50": [
+      "Avranches",
+      "Carentan-les-Marais",
+      "Cherbourg-en-Cotentin",
+      "Granville",
+      "Saint-Lô"
+    ],
+    "51": [
+      "Bezannes",
+      "Châlons-en-Champagne",
+      "REIMS",
+      "Reims"
+    ],
+    "52": [
+      "Chaumont",
+      "Langres"
+    ],
+    "53": [
+      "Château-Gontier-sur-Mayenne",
+      "Laval",
+      "Saint-Berthevin"
+    ],
+    "54": [
+      "Lunéville",
+      "Maxéville",
+      "Mont-Saint-Martin",
+      "Nancy",
+      "Toul",
+      "Vandoeuvre-lès-Nancy"
+    ],
+    "56": [
+      "Lanester",
+      "Le Palais",
+      "Lorient",
+      "Noyal-Pontivy",
+      "Ploemeur",
+      "Saint-Avé",
+      "Vannes"
+    ],
+    "57": [
+      "Ars-Laquenexy",
+      "Forbach",
+      "Henriville",
+      "Metz",
+      "Petite-Rosselle",
+      "Saint-Avold",
+      "Sarreguemines",
+      "Terville",
+      "Thionville"
+    ],
+    "58": [
+      "Nevers"
+    ],
+    "59": [
+      "ARMENTIERES",
+      "Bailleul",
+      "Bondues",
+      "Cambrai",
+      "Dechy",
+      "Douai",
+      "Dunkerque",
+      "Hazebrouck",
+      "Lallaing",
+      "Lambersart",
+      "Lille",
+      "Loos",
+      "Marcq-en-Baroeul",
+      "Maubeuge",
+      "Quesnoy-sur-Deûle",
+      "Roncq",
+      "Roubaix",
+      "Sainghin-en-Weppes",
+      "Saint-Saulve",
+      "Tourcoing",
+      "Valenciennes",
+      "Wattrelos"
+    ],
+    "60": [
+      "Beauvais",
+      "Chamant",
+      "Compiègne",
+      "Senlis"
+    ],
+    "61": [
+      "Alençon",
+      "Flers",
+      "Mortagne-au-Perche"
+    ],
+    "62": [
+      "Berck",
+      "Billy-Montigny",
+      "Blendecques",
+      "Boulogne-sur-Mer",
+      "Béthune",
+      "Hesdin-la-Forêt",
+      "Lens",
+      "Liévin",
+      "Oignies",
+      "Rang-du-Fliers",
+      "Wimille"
+    ],
+    "63": [
+      "Beaumont",
+      "Clermont-Ferrand",
+      "Pérignat-lès-Sarliève"
+    ],
+    "64": [
+      "Anglet",
+      "Aressy",
+      "Ascain",
+      "Bayonne",
+      "Biarritz",
+      "Bizanos",
+      "Briscous",
+      "Pau",
+      "Saint-Jean-de-Luz",
+      "Saint-Palais",
+      "URRUGNE"
+    ],
+    "65": [
+      "Bagnères-de-Bigorre",
+      "Tarbes"
+    ],
+    "66": [
+      "Cabestany",
+      "Perpignan",
+      "Pia",
+      "Saint-Génis-des-Fontaines"
+    ],
+    "67": [
+      "Bischwiller",
+      "Brumath",
+      "Haguenau",
+      "Illkirch-Graffenstaden",
+      "Molsheim",
+      "Morsbronn-les-Bains",
+      "Obernai",
+      "SAVERNE",
+      "Saverne",
+      "Schiltigheim",
+      "Strasbourg",
+      "Sélestat",
+      "Wissembourg"
+    ],
+    "68": [
+      "Altkirch",
+      "Bartenheim",
+      "Colmar",
+      "Mulhouse",
+      "Rouffach"
+    ],
+    "69": [
+      "Albigny-sur-Saône",
+      "Amplepuis",
+      "Arnas",
+      "Bron",
+      "Caluire-et-Cuire",
+      "Chabanière",
+      "Charbonnières-les-Bains",
+      "Gleizé",
+      "LYON",
+      "Lyon",
+      "Lyon 1er Arrondissement",
+      "Lyon 2e  Arrondissement",
+      "Lyon 3e  Arrondissement",
+      "Lyon 4e  Arrondissement",
+      "Lyon 5e  Arrondissement",
+      "Lyon 7e  Arrondissement",
+      "Lyon 8e  Arrondissement",
+      "Lyon 9e  Arrondissement",
+      "Meyzieu",
+      "Neuville-sur-Saône",
+      "Oullins-Pierre-Bénite",
+      "Rillieux-la-Pape",
+      "Saint-Symphorien-sur-Coise",
+      "Sainte-Foy-lès-Lyon",
+      "Tassin-la-Demi-Lune",
+      "Villefranche-sur-Saône",
+      "Villeurbanne",
+      "Écully"
+    ],
+    "70": [
+      "Vesoul"
+    ],
+    "71": [
+      "Chalon-sur-Saône",
+      "Charnay-lès-Mâcon",
+      "Châtenoy-le-Royal",
+      "Le Creusot",
+      "Louhans",
+      "Montceau-les-Mines",
+      "Mâcon"
+    ],
+    "72": [
+      "Le Mans"
+    ],
+    "73": [
+      "Albertville",
+      "Challes-les-Eaux",
+      "Chambéry",
+      "Grésy-sur-Aix",
+      "La Motte-Servolex"
+    ],
+    "74": [
+      "Annecy",
+      "Annecy-le-Vieux",
+      "Contamine-sur-Arve",
+      "Cran-Gevrier",
+      "Epagny Metz-Tessy",
+      "Saint-Julien-en-Genevois",
+      "Thonon-les-Bains"
+    ],
+    "75": [
+      "PARIS",
+      "Paris",
+      "Paris 10e  Arrondissement",
+      "Paris 12e  Arrondissement",
+      "Paris 13e  Arrondissement",
+      "Paris 14e  Arrondissement",
+      "Paris 15e  Arrondissement",
+      "Paris 16e  Arrondissement",
+      "Paris 18e  Arrondissement",
+      "Paris 19e  Arrondissement",
+      "Paris 20e  Arrondissement",
+      "Paris 4e  Arrondissement",
+      "Paris 6e  Arrondissement",
+      "Paris 8e  Arrondissement",
+      "Paris 9e  Arrondissement"
+    ],
+    "76": [
+      "Belbeuf",
+      "Bihorel",
+      "Bois-Guillaume",
+      "Dieppe",
+      "Elbeuf",
+      "Le Havre",
+      "Le Petit-Quevilly",
+      "Mont-Saint-Aignan",
+      "Montivilliers",
+      "Rouen",
+      "Saint-Aubin-sur-Scie",
+      "Saint-Saëns",
+      "Sainte-Adresse",
+      "Yvetot"
+    ],
+    "77": [
+      "Boissise-le-Roi",
+      "Coubert",
+      "Dammarie-les-Lys",
+      "Lagny-sur-Marne",
+      "Meaux",
+      "Melun"
+    ],
+    "78": [
+      "Houilles",
+      "Le Chesnay-Rocquencourt",
+      "Mantes-la-Jolie",
+      "Montigny-le-Bretonneux",
+      "Noisy-le-Roi",
+      "Poissy",
+      "Rambouillet",
+      "Saint-Germain-en-Laye",
+      "Saint-Nom-la-Bretèche",
+      "VERSAILLES",
+      "Versailles",
+      "Villepreux"
+    ],
+    "79": [
+      "Faye-l'Abbesse",
+      "Niort"
+    ],
+    "80": [
+      "AMIENS",
+      "Abbeville",
+      "Amiens",
+      "Saint-Valery-sur-Somme"
+    ],
+    "81": [
+      "ALBI CEDEX 9",
+      "Albi",
+      "Castres",
+      "Saïx",
+      "Valderiès"
+    ],
+    "82": [
+      "Montauban"
+    ],
+    "83": [
+      "Draguignan",
+      "Hyères",
+      "La Seyne-sur-Mer",
+      "Ollioules",
+      "Rians",
+      "Saint-Raphaël",
+      "Six-Fours-les-Plages",
+      "Solliès-Toucas",
+      "Toulon"
+    ],
+    "84": [
+      "Apt",
+      "Avignon",
+      "Carpentras",
+      "Cavaillon",
+      "Pertuis"
+    ],
+    "85": [
+      "Challans",
+      "La Roche-sur-Yon",
+      "Les Sables-d'Olonne",
+      "Nalliers"
+    ],
+    "86": [
+      "Availles-en-Châtellerault",
+      "Poitiers",
+      "Scorbé-Clairvaux"
+    ],
+    "87": [
+      "Limoges",
+      "Saint-Yrieix-la-Perche"
+    ],
+    "88": [
+      "Vittel",
+      "Épinal"
+    ],
+    "89": [
+      "Auxerre",
+      "Avallon",
+      "Gron",
+      "Noyers",
+      "Saint-Denis-lès-Sens",
+      "Sens"
+    ],
+    "90": [
+      "Belfort",
+      "Trévenans"
+    ],
+    "91": [
+      "Briis-sous-Forges",
+      "Chilly-Mazarin",
+      "Corbeil-Essonnes",
+      "Longjumeau",
+      "Orsay",
+      "Saint-Pierre-du-Perray",
+      "Villemoisson-sur-Orge",
+      "Yerres",
+      "Évry-Courcouronnes"
+    ],
+    "92": [
+      "Antony",
+      "Boulogne-Billancourt",
+      "CLAMART",
+      "Clamart",
+      "Garches",
+      "Issy-les-Moulineaux",
+      "LEVALLOIS PERRET",
+      "Le Plessis-Robinson",
+      "Malakoff",
+      "Montrouge",
+      "NEUILLY SUR SEINE",
+      "Neuilly-sur-Seine",
+      "Puteaux",
+      "Rueil-Malmaison",
+      "Saint-Cloud",
+      "Suresnes",
+      "Vanves",
+      "Villeneuve-la-Garenne"
+    ],
+    "93": [
+      "Bobigny",
+      "Montfermeil",
+      "Montreuil",
+      "Saint-Denis",
+      "Saint-Ouen-sur-Seine",
+      "Villepinte"
+    ],
+    "94": [
+      "Bry-sur-Marne",
+      "Champigny-sur-Marne",
+      "Créteil",
+      "Ivry-sur-Seine",
+      "Le Kremlin-Bicêtre",
+      "NOGENT SUR MARNE",
+      "Saint-Maur-des-Fossés",
+      "Sucy-en-Brie",
+      "Thiais",
+      "VINCENNES",
+      "Villejuif",
+      "Villeneuve-Saint-Georges",
+      "Vincennes"
+    ],
+    "95": [
+      "Argenteuil",
+      "Beaumont-sur-Oise",
+      "Chaumontel",
+      "Enghien-les-Bains",
+      "Ermont",
+      "Gonesse",
+      "Goussainville",
+      "Montmorency",
+      "Osny",
+      "Pontoise",
+      "Sannois",
+      "Sarcelles",
+      "Éragny"
+    ],
+    "971": [
+      "Baie-Mahault",
+      "Les Abymes",
+      "Petit-Bourg",
+      "Pointe-à-Pitre"
+    ],
+    "972": [
+      "Fort-de-France",
+      "Le Robert",
+      "Les Trois-Îlets"
+    ],
+    "973": [
+      "Cayenne"
+    ],
+    "974": [
+      "ST PIERRE",
+      "Saint-Benoît",
+      "Saint-Denis",
+      "Saint-Leu",
+      "Saint-Paul",
+      "Saint-Pierre"
+    ],
+    "976": [
+      "Koungou",
+      "Mamoudzou"
+    ],
+    "978": [
+      "Saint-Martin"
+    ],
+    "98": [
+      "Papeete"
+    ]
+  },
+  "couverture": {
+    "tel": 2625,
+    "code_postal": 2982,
+    "mail": 2
+  },
+  "genere_le": "2026-12-16T19:06:42"
+}
